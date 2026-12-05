@@ -1,0 +1,20 @@
+﻿Test ID,Module,Scenario,Expected result,Actual result,Status
+TC-001,LED,Turn LED on using local control,LED turns on and state is consistent,,Not Run
+TC-002,LED,Turn LED off using local control,LED turns off and state is consistent,,Not Run
+TC-003,LED,Toggle LED from dashboard,Displayed state matches device,,Not Run
+TC-004,Fan,Turn fan on using local control,Fan turns on,,Not Run
+TC-005,Fan,Turn fan off using local control,Fan turns off,,Not Run
+TC-006,Fan,Toggle fan from dashboard,Displayed state matches device,,Not Run
+TC-007,Gate,Verify authorized operation on bench model,Gate model responds as specified,,Not Run
+TC-008,Gate,Verify close operation on bench model,Gate model closes as specified,,Not Run
+TC-009,Access control,Verify invalid input on bench model,Access is denied as specified,,Not Run
+TC-010,Access control,Verify expired OTP on bench model,Expired credential is rejected as specified,,Not Run
+TC-011,Dashboard,Refresh page after state change,Displayed state is consistent,,Not Run
+TC-012,Integration,Compare UNO and ESP32 state after device change,State is consistent across controllers,,Not Run
+TC-013,Firebase,Compare recorded LED state with device,Stored state matches observed state,,Not Run
+TC-014,Firebase,Compare recorded fan state with device,Stored state matches observed state,,Not Run
+TC-015,Firebase,Review activity records after normal device actions,Records correspond to actions,,Not Run
+TC-016,Connectivity,Observe dashboard after network interruption in lab,Behavior is recorded against requirements,,Not Run
+TC-017,Connectivity,Observe synchronization after reconnect,Synchronization behavior meets requirements,,Not Run
+TC-018,Regression,Repeat LED and fan scenarios after a change,Existing features still operate as expected,,Not Run
+TC-019,Regression,Repeat affected scenarios following a fix,Previously observed defect no longer occurs if fix succeeds,,Not Run
