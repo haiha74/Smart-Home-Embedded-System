@@ -1,0 +1,5 @@
+secrets.h
+config.local.h
+.env
+*.log
+.DS_Store
