@@ -1,0 +1,7 @@
+# Setup notes
+
+The two original Arduino sketches are included with configuration placeholders. The sketch folders match the sketch filenames for Arduino IDE. The original report is not included because it contains personal information.
+
+Use a private laboratory setup and configure your own credentials locally. Do not commit real configuration values or expose the prototype to the public internet. The placeholder default password must be replaced locally before any hardware use. Rotate any original credentials that may have been shared. Obtain team permission before publishing shared firmware or documentation.
+
+This is an academic prototype, not a production access-control system. The sanitized firmware has not been compiled or tested on hardware. Refer to the include directives in each sketch for dependencies.
